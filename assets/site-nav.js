@@ -230,7 +230,7 @@
   else installDuplicateGuard();
 
   load('/assets/site-nav-core.js?v=20260911-1',function(){
-    load('/assets/site-strengthening.js?v=20260915-water-1',function(){
+    load('/assets/site-strengthening.js?v=20261212-id-1',function(){
       load('/assets/water-management-context.js?v=20260915-1',function(){
         load('/assets/site-coherence.js?v=20260915-2',function(){
           load('/assets/evidence-history-coherence.js?v=20260915-1',function(){
