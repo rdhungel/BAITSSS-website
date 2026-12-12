@@ -165,8 +165,7 @@
 
     if(path==='/'){
       setMeta('BAITSSS is a field-scale water analysis and scientific decision-support system for evapotranspiration, soil-water dynamics, irrigation behavior, conservation and management scenarios, verification, research, and technical planning.','https://baitsss.com/');
-      if(h1) text(h1,'Field-scale water analysis for management, research, and decision support.');
-      if(lede) text(lede,'BAITSSS connects satellite observations, hourly weather, soils, vegetation, irrigation information, and process-based simulation to examine water use, soil-water response, irrigation behavior, spatial variability, and management scenarios. It is designed to work alongside the measurements, records, and planning systems already used in water management.');
+      // Homepage headline and lead are owned by index.html; do not override them.
       if(eyebrow) text(eyebrow,'Field-scale water analysis · Desktop V1');
       tuneHomepageFlagshipVideo(hero);
       installHomepageAudienceValue();
